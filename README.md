@@ -1,4 +1,4 @@
-# Portfolio — Germán Reyes
+# Portfolio — Ing. Alehna Echarry
 
 Portafolio profesional de alto impacto. Stack: **React + Tailwind CSS + Vite**.
 
